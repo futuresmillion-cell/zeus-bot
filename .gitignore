@@ -1,0 +1,22 @@
+venv/
+venv_tf/
+__pycache__/
+*.pyc
+.env
+
+# logs
+logs/
+*.log
+
+# modelos pesados
+models/
+*.pt
+*.pth
+*.pkl
+
+# banco de dados
+*.db
+
+# outros pesados
+*.zip
+*.csv
